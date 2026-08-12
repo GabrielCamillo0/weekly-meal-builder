@@ -1,0 +1,10 @@
+export { Nav } from "./nav";
+export { Hero } from "./hero";
+export { StopDeciding } from "./stop-deciding";
+export { SmartOverlap } from "./smart-overlap";
+export { BuiltAroundWeek } from "./built-around-week";
+export { CookOnce } from "./cook-once";
+export { EverythingOrganized } from "./everything-organized";
+export { Pricing } from "./pricing";
+export { Faq } from "./faq";
+export { Footer } from "./footer";
